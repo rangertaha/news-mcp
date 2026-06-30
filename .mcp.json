@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "news": {
+      "command": "go",
+      "args": ["run", "./cmd/news", "mcp"]
+    }
+  }
+}
